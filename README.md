@@ -1,19 +1,142 @@
-<h1 align="center">Hi 👋, I'm Aastha Singh</h1>
+# 👋 Hey, I'm Aastha Singh!
+
 <h3 align="center">Code. Create. Challenge the Ordinary. 🚀</h3>
 
-- 🌱 I’m currently learning **AI/ML | Data Science | Full Stack Development | Open Source | DSA**
-
-- 👯 Project 01 **ChargeSync**
-
-- 🤝 Project 02 **TrustDrive**
-
-- 📫 How to reach me **aastha.singh.leo986@gmail.com**
-
-- ⚡ Fun fact **I turn random ideas into hackathon projects, bugs into lessons, and coffee into code! ☕**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <i>Curiosity is my superpower. Code is my canvas. Innovation is my destination.</i>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00C896&center=true&vCenter=true&width=650&lines=AI%2FML+Explorer+%F0%9F%A4%96;Turning+Ideas+Into+Reality+%F0%9F%9A%80;Hackathon+Enthusiast+%F0%9F%8F%86;Learning+Today%2C+Building+Tomorrow+%E2%9C%A8" alt="Typing SVG" />
+</p>
+
+---
+
+### 🧬 A Little About Me
+
+I'm an undergraduate Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**, fascinated by the endless possibilities of technology.
+
+I love exploring the *"what ifs"* — What if machines could make smarter decisions?
+What if a simple idea could solve a real-world problem?
+What if we could build something that actually makes a difference?
+
+That's what keeps me experimenting, learning and building.
+
+I'm particularly interested in the intersection of **AI, software development and real-world problem-solving**.
+From brainstorming ideas at hackathons to bringing prototypes to life, I enjoy every part of the journey.
+
+- 🧠 Curious about how intelligence can be engineered.
+- 🚀 Always looking for the next interesting problem to solve.
+- 🏆 Hackathon enthusiast who loves turning ideas into prototypes.
+- 🌱 Growing through continuous learning and open-source contributions.
+- 🤝 Believe that the best things are built through collaboration.
+
+### 🔬 What's Cooking in My Tech Lab?
+
+Currently experimenting with:
+
+| Area | What I'm exploring |
+|---|---|
+| 🤖 AI & ML | Machine learning, intelligent systems and data-driven solutions |
+| 📊 Data Science | Finding patterns and stories hidden inside data |
+| 🌐 Web Development | Building interactive and user-friendly experiences |
+| ⚙️ Backend Development | APIs, databases and the logic behind applications |
+| 🧩 DSA | Strengthening problem-solving one algorithm at a time |
+| 🌍 Open Source | Learning, contributing and growing with the community |
+
+**My current mindset:** Learn something new. Build something useful. Break something accidentally. Debug it. Repeat. 😄
+
+### 🚀 Things I've Been Building
+
+I don't just enjoy learning about technology — I love putting it to work!
+
+**⚡ ChargeSync — Smarter Charging, Smarter Energy**
+
+An intelligent EV charging coordination solution designed to optimize power distribution, manage charging priorities and reduce peak-load stress in shared charging environments.
+
+**🚗 TrustDrive — Trust Before the Drive**
+
+An AI-powered virtual validation framework for software-defined vehicle safety systems, exploring scenario simulation, fault injection and risk-based evaluation of Lane Keeping Assist.
+
+**🛣️ RoadSense AI — Giving Roads a Digital Voice**
+
+An intelligent road monitoring concept that explores smartphone sensor data to identify road anomalies and support smarter road safety management.
+
+
+### 🛠️ My Technical Arsenal
+
+I believe tools are only as powerful as the ideas behind them.
+
+**Languages**
+<p>
+  Python • Java • C • JavaScript • SQL
+</p>
+
+**Frontend Development**
+<p>
+  HTML5 • CSS3 • JavaScript • React
+</p>
+
+**Backend & Databases**
+<p>
+  FastAPI • SQLite • REST APIs
+</p>
+
+**AI / ML & Data Science**
+<p>
+  NumPy • Pandas • Matplotlib • Scikit-learn
+</p>
+
+**Tools & Platforms**
+<p>
+  Git • GitHub • VS Code • PyCharm • Jupyter Notebook • Streamlit
+</p>
+
+### 🎭 The Human Behind the Code
+
+A few things you won't find in my commit history:
+
+- 🎨 Painting is where my creative side takes over.
+- 💃 Dancing is my favourite way to hit the refresh button.
+- 📚 I enjoy getting lost in books and exploring different perspectives.
+- 💡 My brain usually has more project ideas than available hours.
+- 🏆 Give me a hackathon problem and I'll probably start brainstorming solutions before finishing the problem statement.
+- 😂 I believe every bug is a learning opportunity — although some bugs really test that belief.
+
+### 🧠 My Developer Philosophy
+
+```python
+while curiosity:
+    learn_something_new()
+    experiment_with_ideas()
+    build_something_meaningful()
+    
+    if things_break:
+        debug()
+        learn_from_mistakes()
+        
+    keep_growing()
+```
+
+I don't believe in knowing everything. I believe in being curious enough to keep learning anything.
+
+### 🤝 Let's Connect & Create!
+
+I'm always excited to connect with fellow developers, innovators and people who love building things.
+
+- 📧 Email: **aastha.singh.leo986@gmail.com**
+- 💼 LinkedIn: **https://www.linkedin.com/in/aastha-singh-6927a9370**
+
+---
+
+<p align="center">
+  <b>✨ Think boldly. Build fearlessly. Keep evolving. ✨</b>
+</p>
+
+<p align="center">
+  <i>"The future isn't something we wait for. It's something we build."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00C896&height=100&section=footer" width="100%" />
+</p>

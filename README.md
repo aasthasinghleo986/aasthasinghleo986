@@ -16,7 +16,7 @@
 
 I'm an undergraduate Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**, fascinated by the endless possibilities of technology.
 
-I love exploring the *"what ifs"* — What if machines could make smarter decisions?
+I love exploring the *what ifs* — What if machines could make smarter decisions?
 What if a simple idea could solve a real-world problem?
 What if we could build something that actually makes a difference?
 
@@ -121,8 +121,6 @@ while curiosity:
 I don't believe in knowing everything. I believe in being curious enough to keep learning anything.
 
 ### 🤝 Let's Connect & Create!
-
-I'm always excited to connect with fellow developers, innovators and people who love building things.
 
 - 📧 Email: **aastha.singh.leo986@gmail.com**
 - 💼 LinkedIn: **https://www.linkedin.com/in/aastha-singh-6927a9370**
